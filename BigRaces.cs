@@ -38,7 +38,7 @@ class Beach : Game
         int sum = 0;
         for (int i = 0; i < team.Count; i++)
         {
-            sum += random.Next(0, 10);
+            sum += random.Next(0, 100);
         }
         return sum;
     }
@@ -55,7 +55,7 @@ class Mousetrap : Game
         int sum = 0;
         for (int i = 0; i < team.Count; i++)
         {
-            sum += random.Next(0, 10);
+            sum += random.Next(0, 100);
         }
         return sum;
     }
@@ -72,7 +72,7 @@ class Sea : Game
         int sum = 0;
         for (int i = 0; i < team.Count; i++)
         {
-            sum += random.Next(0, 10);
+            sum += random.Next(0, 100);
         }
         return sum;
     }
@@ -89,7 +89,7 @@ class Fishing : Game
         int sum = 0;
         for (int i = 0; i < team.Count; i++)
         {
-            sum += random.Next(0, 10);
+            sum += random.Next(0, 100);
         }
         return sum;
     }
@@ -106,7 +106,7 @@ class Postmen : Game
         int sum = 0;
         for (int i = 0; i < team.Count; i++)
         {
-            sum += random.Next(0, 10);
+            sum += random.Next(0, 100);
         }
         return sum;
     }
@@ -123,7 +123,7 @@ class Slide : Game
         int sum = 0;
         for (int i = 0; i < team.Count; i++)
         {
-            sum += random.Next(0, 10);
+            sum += random.Next(0, 100);
         }
         return sum;
     }
@@ -140,7 +140,7 @@ class Dota2 : Game
         int sum = 0;
         for (int i = 0; i < team.Count; i++)
         {
-            sum += random.Next(0, 10);
+            sum += random.Next(0, 100);
         }
         return sum;
     }
